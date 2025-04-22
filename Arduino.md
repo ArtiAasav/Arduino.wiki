@@ -88,3 +88,27 @@ Loob ekraanil pilte
 ![Kuvatõmmis 2025-04-15 113940](https://github.com/user-attachments/assets/90fcab71-ca79-4d29-913c-ba5a27679736)
 
 18. LED
+
+Lähevad põlema kui saavad pinget
+
+![image](https://github.com/user-attachments/assets/fb61fd7c-6b63-45c8-a05f-12a02bafa758)
+
+19. Takisti
+
+Piirab elektrivoolu.
+
+![image](https://github.com/user-attachments/assets/a01b8168-7596-4d7b-9f89-e9a10d7dcd3c)
+
+20. Juhtmed
+
+Juhivad elektrivoolu.
+
+![image](https://github.com/user-attachments/assets/a4fa859f-a963-4160-a10b-ebf78615706c)
+
+21. Arduino ja Breadboard
+
+Arduino on mikrokontroller.
+
+Breadboard kasutatakse ajutiste ahelate ehitamiseks
+
+![image](https://github.com/user-attachments/assets/c7f67259-cb19-42c8-bc5c-a91161414cad)
