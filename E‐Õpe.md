@@ -29,4 +29,4 @@ Link Fototakisti ja Serial Monitori suhtlemise koodiks: https://www.instructable
 
 Ülejäänud kood võetud ChatGPT-st ja natuke muudetud kommentaare ja mida Serial Monitor ütleb. Võin vajadusel seletada mida kood teeb.
 
-Töö Thinkercadis: https://www.tinkercad.com/things/4EFn9RvXmt0-e-oppe-too/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fcircuits
+Töö Tinkercadis: https://www.tinkercad.com/things/4EFn9RvXmt0-e-oppe-too/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fcircuits
